@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Price Check Pros | Have your quote read before you sign</title>
-<meta name="description" content="Holding a heating, roofing, window or septic quote in Dutchess or Ulster County? Send a photo. Get a straight answer by text: fair, high, or worth a second quote.">
+<meta name="description" content="Holding a heating, roofing, window or septic quote in Dutchess or Ulster County? Send a photo. Get a straight answer by text: looks fair, or worth a second quote.">
 <meta name="theme-color" content="#f6f2ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3a33'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%23f6f2ea' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -25,7 +25,7 @@ h1{font-size:clamp(2.2rem,4.6vw,3.5rem)}
 h2{font-size:clamp(1.7rem,3vw,2.35rem)}
 h3{font-size:1.2rem}
 p{margin:0 0 1em}
-.eyebrow{font:600 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:18px}
+.eyebrow{font:600 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#7d5627;margin-bottom:18px}
 .muted{color:var(--ink-2)}
 .small{font-size:.86rem;line-height:1.5}
 .ph{background:var(--ph);border-radius:4px;padding:0 4px}
@@ -67,12 +67,12 @@ input:focus{outline:2px solid var(--pine);outline-offset:1px;border-color:var(--
 .drop span{font-size:.85rem;color:var(--ink-2)}
 .drop .ico{flex:none;width:42px;height:42px;border-radius:10px;background:#eef3f0;display:grid;place-items:center}
 .files{font-size:.85rem;color:var(--pine);margin-top:6px;min-height:1em}
-.consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:.8rem;line-height:1.45;color:var(--ink-2)}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:.86rem;line-height:1.45;color:var(--ink-2)}
 .consent input{margin-top:3px;width:16px;height:16px;flex:none;accent-color:var(--pine)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:18px;padding:15px 20px;border:0;border-radius:11px;background:var(--pine);color:#fff;font:600 1.02rem/1 var(--sans);cursor:pointer;text-decoration:none;transition:background .15s}
 .btn:hover{background:var(--pine-2)}
 .btn[disabled]{opacity:.6;cursor:wait}
-.fine{margin:14px 0 0;font-size:.8rem;color:var(--ink-2);text-align:center}
+.fine{margin:14px 0 0;font-size:.86rem;color:var(--ink-2);text-align:center}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .done{display:none;padding:8px 4px}
 .done h2{font-size:1.6rem}
@@ -188,11 +188,11 @@ footer a{color:var(--ink-2)}
     <div>
       <div class="eyebrow" id="eyebrow">Dutchess and Ulster County homeowners</div>
       <h1 id="headline">Before you sign a big home quote, have someone read it.</h1>
-      <p class="lede" id="lede">Send a photo of your heating, roofing, window or septic quote. You'll get a text back with a straight answer (fair, high, or worth a second quote) and the questions to ask before you sign anything.</p>
+      <p class="lede" id="lede">Send a photo of your heating, roofing, window or septic quote. Mason texts back whether it looks fair, and what to ask before you sign.</p>
       <ul class="points">
         <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#e3efe7"/><path d="M5.2 9.3l2.4 2.4 5-5.2" stroke="#1f3a33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Free to you.</b> No account, no sign-up.</span></li>
         <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#e3efe7"/><path d="M5.2 9.3l2.4 2.4 5-5.2" stroke="#1f3a33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Read by a real person, usually answered by text within the hour.</span></li>
-        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#e3efe7"/><path d="M5.2 9.3l2.4 2.4 5-5.2" stroke="#1f3a33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No calls from anyone you didn't pick. If it looks fair, we'll tell you to sign it.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#e3efe7"/><path d="M5.2 9.3l2.4 2.4 5-5.2" stroke="#1f3a33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No calls from anyone you didn't pick. If it looks fair, we'll say so.</span></li>
       </ul>
     </div>
 
@@ -227,7 +227,7 @@ footer a{color:var(--ink-2)}
         </div>
         <div class="field"><label for="phone">Mobile number</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(845) 555-0123" required></div>
 
-        <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Text me about this quote at the number above, including one introduction if I approve a firm by name. Msg and data rates may apply. Message frequency varies. Reply STOP to stop, HELP for help. <a href="/privacy">Privacy</a></span></label>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Text me about this quote at the number above, including one introduction if I approve a firm by name. Msg and data rates may apply. Message frequency varies. Reply STOP to stop, HELP for help. Consent isn't a condition of any purchase. <a href="/privacy">Privacy and text terms</a></span></label>
 
         <div class="hp" aria-hidden="true"><label>Leave blank<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
         <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="landing_variant">
@@ -252,13 +252,13 @@ footer a{color:var(--ink-2)}
     <div class="head">
       <div class="eyebrow">What comes back</div>
       <h2>A plain answer, and the questions worth asking.</h2>
-      <p class="muted">Sometimes the answer is that the quote is fine. Sometimes there's something you'd want to know before money changes hands.</p>
+      <p class="muted">Sometimes the answer is that the quote is fine. Sometimes there's something you'd want to know before you pay a deposit.</p>
     </div>
     <div class="samples">
       <div class="card thread">
         <div class="meta"><span>Heat pump replacement, Woodstock</span><span class="tag second">Worth a second quote</span></div>
         <div class="bubble them">Here's the heat pump quote. $24,800 after the rebate. They said the price is good through Friday.</div>
-        <div class="bubble us">Thanks. Two things stood out. The quote lists a 4 ton system but there's no load calculation, so there's no way to know that's the right size for your house. And the $8,000 rebate is already taken off the price, before anyone has approved it.<ol><li>Did you do a room-by-room load calculation? Can I see it?</li><li>What's my price if the rebate doesn't come through?</li><li>What's the labor warranty, separate from the manufacturer's?</li></ol></div>
+        <div class="bubble us">Thanks. Two things stood out. The quote lists a 4 ton system but there's no load calculation, so there's no way to know that's the right size for your house. And the $8,000 rebate is taken off up front, which is normal, but nothing says what you owe if it's denied.<ol><li>Did you do a room-by-room load calculation? Can I see it?</li><li>What's my price if the rebate doesn't come through?</li><li>What's the labor warranty, separate from the manufacturer's?</li></ol></div>
         <div class="bubble us">I'd get one more quote before Friday. Want me to set one up?</div>
         <p class="sample-note">Sample, not a real customer.</p>
       </div>
@@ -266,7 +266,7 @@ footer a{color:var(--ink-2)}
         <div class="meta"><span>Roof replacement, Rhinebeck</span><span class="tag fair">Looks fair</span></div>
         <div class="bubble them">Roof quote attached. Is this reasonable?</div>
         <div class="bubble us">This one looks fair. Full tear-off to the deck, ice and water shield at the eaves and valleys, new flashing and drip edge, and a 10 year workmanship warranty, all in writing. That's what you want to see.</div>
-        <div class="bubble us">One question before you sign: if they find rotted decking, what's the price per sheet? Get that number on paper. Otherwise I'd go ahead.</div>
+        <div class="bubble us">One question before you sign: if they find rotted decking, what's the price per sheet? Get that number on paper. Otherwise it reads like a solid quote.</div>
         <p class="sample-note">Sample, not a real customer.</p>
       </div>
     </div>
@@ -292,7 +292,7 @@ footer a{color:var(--ink-2)}
     <div class="head">
       <div class="eyebrow">What gets checked</div>
       <h2>What a complete quote should spell out.</h2>
-      <p class="muted">Most quotes that go wrong fail on scope before they fail on price. Here's what we look for, and the question to ask if it's missing.</p>
+      <p class="muted">Price is only part of it. Here's what a good quote spells out, and what to ask if it's missing.</p>
     </div>
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" aria-controls="p-hvac" id="tab-hvac">Heating and cooling</button>
@@ -328,7 +328,7 @@ footer a{color:var(--ink-2)}
         <li><b>A price that doesn't expire tonight</b><span class="ask">Will you honor this price for a week while I compare?</span></li>
         <li><b>Financing terms spelled out</b><span class="ask">What's the APR, and what's the cash price?</span></li>
         <li><b>Trim, capping and flashing details</b><span class="ask">How is the exterior trim finished and sealed?</span></li>
-        <li><b>Your right to cancel</b><span class="ask">Most sales made in your home come with three days to cancel. Is that notice in the contract?</span></li>
+        <li><b>Your right to cancel</b><span class="ask">Most sales made in your home come with three business days to cancel. Is that notice in the contract?</span></li>
       </ul>
     </div>
     <div class="panel" id="p-septic" role="tabpanel" aria-labelledby="tab-septic">
@@ -338,7 +338,7 @@ footer a{color:var(--ink-2)}
         <li><b>Soil and perc testing</b><span class="ask">Who does the testing, and what if the results change the design?</span></li>
         <li><b>Tank, field, fill and restoration itemized</b><span class="ask">Is regrading and seeding the yard included?</span></li>
         <li><b>Payments tied to approvals, not just signatures</b><span class="ask">Can the deposit wait until the county approves the plan?</span></li>
-        <li><b>The state replacement grant</b><span class="ask">Near a protected waterbody, New York may cover up to half, to $10,000. Has anyone checked?</span></li>
+        <li><b>The state replacement grant</b><span class="ask">A state grant may cover part of the cost for homes near protected water. Has anyone checked?</span></li>
       </ul>
     </div>
   </div>
@@ -347,9 +347,9 @@ footer a{color:var(--ink-2)}
 <section id="mason">
   <div class="wrap">
     <div class="card note">
-      <div class="avatar">Photo of Mason</div>
+      <div class="avatar" aria-hidden="true" style="font:600 2.4rem/1 var(--serif);color:#f6f2ea;background:#1f3a33">M</div>
       <div>
-        <p>"Hi, I'm Mason. I read every quote that comes in, and the text you get back is from me, not a bot. I also work with a small team of contractors with residential and commercial experience in HVAC, plumbing, construction and rehab. When a quote needs a second opinion, I ask them."</p>
+        <p>"Hi, I'm Mason. I read every quote that comes in, and the answer you get back is from me. When a quote needs a second opinion, I ask a small team of contractor friends with years of residential and commercial work in HVAC, plumbing, construction and rehab."</p>
         <div class="sig">Mason, Price Check Pros</div>
       </div>
     </div>
@@ -366,7 +366,7 @@ footer a{color:var(--ink-2)}
       <div><b>No list of five contractors</b><span>At most one suggestion, and only if a second quote makes sense.</span></div>
       <div><b>No calls you didn't ask for</b><span>Nobody contacts you unless you approve them by name.</span></div>
       <div><b>No sharing your photo</b><span>Your quote photo never goes to a contractor, and it's deleted within 30 days.</span></div>
-      <div><b>No charge</b><span>The check is free. There's nothing to sign up for.</span></div>
+      <div><b>No charge</b><span>Reading your quote is free. There's nothing to sign up for.</span></div>
     </div>
   </div>
 </section>
@@ -379,10 +379,10 @@ footer a{color:var(--ink-2)}
       <details><summary>Do I have to use the firm you suggest?</summary><p>No. You can say no, ask for a different suggestion, or just take the answer and the questions and go back to your contractor.</p></details>
       <details><summary>What happens to my photo and my number?</summary><p>Your photo is read here and deleted within 30 days. It's never sent to a contractor. If you approve a firm by name, that one firm gets your name, your number and a short summary of the job. We don't sell your information to lead lists. <a href="/privacy">Privacy details</a>.</p></details>
       <details><summary>How fast will I hear back?</summary><p>You get a confirmation text right away. Mason reads quotes 7 AM to 7 PM, seven days a week, and usually replies within the hour. Anything sent overnight gets an answer the next morning. If something is hard to read, Mason will text you for another photo first.</p></details>
-      <details><summary>I already signed. Is it too late?</summary><p>Not always. Most sales made in your home come with three days to cancel. Send it anyway and we'll tell you what we see.</p></details>
+      <details><summary>I already signed. Is it too late?</summary><p>Not always. Most sales made in your home come with three business days to cancel. Send it anyway and we'll tell you what we see.</p></details>
       <details><summary>Can you tell me if I qualify for a rebate?</summary><p>We'll check how the rebate is shown on the quote and what to ask about it. The utility or the program decides who qualifies.</p></details>
       <details><summary>Are you a contractor?</summary><p>No. We don't do the work and we aren't part of your contract. We read the quote, not the house, so we can't diagnose equipment or soil from a photo.</p></details>
-      <details><summary>Where do you work?</summary><p>Dutchess and Ulster County, including Beacon, Fishkill, Hyde Park, Millbrook, Pawling, Poughkeepsie, Red Hook, Rhinebeck, Kingston, New Paltz, Saugerties, Woodstock and the towns around them.</p></details>
+      <details><summary>Who can send a quote?</summary><p>Homeowners in Dutchess and Ulster County, including Beacon, Fishkill, Hyde Park, Millbrook, Pawling, Poughkeepsie, Red Hook, Rhinebeck, Kingston, New Paltz, Saugerties, Woodstock and the towns around them.</p></details>
     </div>
   </div>
 </section>
@@ -469,6 +469,8 @@ footer a{color:var(--ink-2)}
     if (!/^\d{5}$/.test(form.elements.zip.value.trim())) return fail('Add a 5 digit ZIP code.');
     if (form.elements.phone.value.replace(/\D/g,'').length < 10) return fail('Add a mobile number we can text.');
     if (!form.elements.consent.checked) return fail('Check the box so we can text you the answer.');
+    var total = 0; for (var i = 0; i < fileIn.files.length; i++) total += fileIn.files[i].size;
+    if (total > 20 * 1024 * 1024) return fail('Those files are too big together. Send up to 3 photos, or email them to mason@pricecheckpros.com.');
     btn.disabled = true; btn.firstChild.textContent = 'Sending… ';
     fetch(form.action, { method:'POST', mode:'no-cors', body:new FormData(form), headers:{ 'Accept':'application/javascript' } })
       .then(function(){
